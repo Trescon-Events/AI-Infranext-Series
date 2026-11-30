@@ -2100,6 +2100,29 @@ a, a:hover, a:focus, a:active {
 }
 
 /* Checkbox & Radio Lists - Fix bullet points and tight spacing */
+.ain-hubspot-container ul,
+.ain-hubspot-container ol,
+.ain-hubspot-container li,
+.ain-hubspot-container .hs-form ul,
+.ain-hubspot-container .hs-form ol,
+.ain-hubspot-container .hs-form li,
+.ain-hubspot-container .inputs-list,
+.ain-hubspot-container .inputs-list li {
+  list-style: none !important;
+  list-style-type: none !important;
+  list-style-image: none !important;
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+}
+
+.ain-hubspot-container li::marker,
+.ain-hubspot-container li::before,
+.ain-hubspot-container .hs-form li::marker,
+.ain-hubspot-container .hs-form li::before {
+  display: none !important;
+  content: "" !important;
+}
+
 .ain-hubspot-container .hs-form ul.inputs-list {
   list-style: none !important;
   list-style-type: none !important;
@@ -2109,10 +2132,13 @@ a, a:hover, a:focus, a:active {
 
 .ain-hubspot-container .hs-form ul.inputs-list li,
 .ain-hubspot-container .hs-form li.hs-form-checkbox,
-.ain-hubspot-container .hs-form li.hs-form-radio {
+.ain-hubspot-container .hs-form li.hs-form-radio,
+.ain-hubspot-container .hs-form-checkbox,
+.ain-hubspot-container .hs-form-radio,
+.ain-hubspot-container .hs-form-booleancheckbox {
   list-style: none !important;
   list-style-type: none !important;
-  margin: 0 0 10px 0 !important;
+  margin: 8px 0 !important;
   padding: 0 !important;
   display: flex !important;
   align-items: center !important;
@@ -2120,34 +2146,52 @@ a, a:hover, a:focus, a:active {
 
 .ain-hubspot-container .hs-form ul.inputs-list label,
 .ain-hubspot-container .hs-form .hs-form-checkbox-display,
-.ain-hubspot-container .hs-form .hs-form-radio-display {
+.ain-hubspot-container .hs-form .hs-form-radio-display,
+.ain-hubspot-container .hs-form-checkbox label,
+.ain-hubspot-container .hs-form-radio label,
+.ain-hubspot-container .hs-form-booleancheckbox label,
+.ain-hubspot-container .hs-fieldtype-checkbox label,
+.ain-hubspot-container .hs-fieldtype-booleancheckbox label,
+.ain-hubspot-container label.hs-form-checkbox-display,
+.ain-hubspot-container label.hs-form-booleancheckbox-display {
   display: inline-flex !important;
   align-items: center !important;
   font-family: "Plus Jakarta Sans", sans-serif !important;
   font-size: 14.5px !important;
-  font-weight: 400 !important;
+  font-weight: 500 !important;
   text-transform: none !important;
   letter-spacing: normal !important;
   color: #E2ECF5 !important;
   cursor: pointer !important;
-  margin-bottom: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
 }
 
 .ain-hubspot-container .hs-form ul.inputs-list input[type="checkbox"],
 .ain-hubspot-container .hs-form ul.inputs-list input[type="radio"],
 .ain-hubspot-container .hs-form input[type="checkbox"],
-.ain-hubspot-container .hs-form input[type="radio"] {
+.ain-hubspot-container .hs-form input[type="radio"],
+.ain-hubspot-container input[type="checkbox"],
+.ain-hubspot-container input[type="radio"] {
   width: 18px !important;
   height: 18px !important;
   min-width: 18px !important;
+  max-width: 18px !important;
   margin: 0 12px 0 0 !important;
   padding: 0 !important;
   accent-color: var(--blue, #1F6FB2) !important;
   cursor: pointer !important;
   vertical-align: middle !important;
+  flex-shrink: 0 !important;
 }
 
-.ain-hubspot-container .hs-form ul.inputs-list span {
+.ain-hubspot-container .hs-form ul.inputs-list span,
+.ain-hubspot-container .hs-form-checkbox span,
+.ain-hubspot-container .hs-form-radio span,
+.ain-hubspot-container .hs-form-booleancheckbox span,
+.ain-hubspot-container .inputs-list span,
+.ain-hubspot-container .hs-fieldtype-checkbox span,
+.ain-hubspot-container .hs-fieldtype-booleancheckbox span {
   font-family: "Plus Jakarta Sans", sans-serif !important;
   font-size: 14.5px !important;
   font-weight: 500 !important;

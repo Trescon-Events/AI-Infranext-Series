@@ -568,7 +568,7 @@
 
           <!-- Synchronized Visual Stage -->
           <div class="ain-sponsor-stage" id="sponsorStage">
-            <img src="assets/img/highlights/sponsorship-01.jpg?v=2" alt="Sponsorship Stage" class="ain-sponsor-stage-img" id="sponsorStageImg" />
+            <img src="assets/img/highlights/sponsorship-01.jpg?v=3" alt="Sponsorship Stage" class="ain-sponsor-stage-img" id="sponsorStageImg" />
             <div class="ain-sponsor-stage-body">
               <h3 class="ain-sponsor-stage-title" id="sponsorStageTitle">Main-Stage Authority</h3>
               <p class="ain-sponsor-stage-desc" id="sponsorStageDesc">
@@ -690,7 +690,20 @@
                 portalId: "2953901",
                 formId: "4b66d90c-992c-42c9-a5c0-6eb93a8819bd",
                 region: "na1",
-                target: "#hubspotFormTarget"
+                target: "#hubspotFormTarget",
+                onFormReady: function($form) {
+                  // Ensure bullet points are stripped and checkboxes aligned
+                  var container = document.getElementById('hubspotFormTarget');
+                  if (container) {
+                    var items = container.querySelectorAll('ul, ol, li');
+                    items.forEach(function(el) {
+                      el.style.listStyle = 'none';
+                      el.style.listStyleType = 'none';
+                      el.style.paddingLeft = '0';
+                      el.style.marginLeft = '0';
+                    });
+                  }
+                }
               });
             </script>
           </div>
@@ -994,7 +1007,7 @@
       {
         title: 'Main-Stage Authority',
         desc: 'Deliver keynote vision presentations, chair plenary architecture debates, and position your executive leadership before the full regional delegation.',
-        img: 'assets/img/highlights/sponsorship-01.jpg?v=2'
+        img: 'assets/img/highlights/sponsorship-01.jpg?v=3'
       },
       {
         title: 'Closed-Door CXO Boardrooms',
